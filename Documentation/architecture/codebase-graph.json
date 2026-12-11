@@ -188,12 +188,6 @@
       "src": "config:manifest.schema.json"
     },
     {
-      "dst": "symbol:AGENTS.md#Build / package / test (as documented in README.md)",
-      "evidence": "AGENTS.md:1",
-      "rel": "defines",
-      "src": "doc:AGENTS.md"
-    },
-    {
       "dst": "symbol:AGENTS.md#Graph",
       "evidence": "AGENTS.md:1",
       "rel": "defines",
@@ -206,19 +200,37 @@
       "src": "doc:AGENTS.md"
     },
     {
-      "dst": "symbol:AGENTS.md#Safety",
+      "dst": "symbol:AGENTS.md#Protected paths",
       "evidence": "AGENTS.md:1",
       "rel": "defines",
       "src": "doc:AGENTS.md"
     },
     {
-      "dst": "symbol:AGENTS.md#What this repo is",
+      "dst": "symbol:AGENTS.md#Release",
       "evidence": "AGENTS.md:1",
       "rel": "defines",
       "src": "doc:AGENTS.md"
     },
     {
-      "dst": "symbol:AGENTS.md#driver-fan \u2014 Codex executors",
+      "dst": "symbol:AGENTS.md#Rules",
+      "evidence": "AGENTS.md:1",
+      "rel": "defines",
+      "src": "doc:AGENTS.md"
+    },
+    {
+      "dst": "symbol:AGENTS.md#Test",
+      "evidence": "AGENTS.md:1",
+      "rel": "defines",
+      "src": "doc:AGENTS.md"
+    },
+    {
+      "dst": "symbol:AGENTS.md#What this is",
+      "evidence": "AGENTS.md:1",
+      "rel": "defines",
+      "src": "doc:AGENTS.md"
+    },
+    {
+      "dst": "symbol:AGENTS.md#driver-fan",
       "evidence": "AGENTS.md:1",
       "rel": "defines",
       "src": "doc:AGENTS.md"
@@ -654,6 +666,24 @@
       "evidence": ".github/tests/test-graph-freshness.sh:1",
       "rel": "defines",
       "src": "script:.github/tests/test-graph-freshness.sh"
+    },
+    {
+      "dst": "symbol:ci/affected.sh#add_all",
+      "evidence": "ci/affected.sh:1",
+      "rel": "defines",
+      "src": "script:ci/affected.sh"
+    },
+    {
+      "dst": "symbol:ci/affected.sh#add_cmd",
+      "evidence": "ci/affected.sh:1",
+      "rel": "defines",
+      "src": "script:ci/affected.sh"
+    },
+    {
+      "dst": "symbol:ci/affected.sh#matches_any",
+      "evidence": "ci/affected.sh:1",
+      "rel": "defines",
+      "src": "script:ci/affected.sh"
     },
     {
       "dst": "symbol:driver_packager/createc4z/CreateC4Z.py#CreateC4Z",
@@ -1970,6 +2000,132 @@
       "src": "script:generator/project_graph.py"
     },
     {
+      "dst": "symbol:tests/test_c4z.py#TestC4z",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#TestC4z.test_license_key_default_is_empty",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#TestC4z.test_package_present_and_zip_opens",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#TestC4z.test_required_members_and_no_plain_lua_or_salt",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#TestC4z.test_version_matches_build_folder",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#_child_text",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#_driver_root",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#_local",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "symbol:tests/test_c4z.py#_packages",
+      "evidence": "tests/test_c4z.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_c4z.py"
+    },
+    {
+      "dst": "script:ci/affected.sh",
+      "evidence": ".github/workflows/ci.yml:20",
+      "rel": "runs",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "script:ci/affected.sh",
+      "evidence": ".github/workflows/ci.yml:22",
+      "rel": "runs",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs.ci",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs.ci.runs-on",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs.ci.steps",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#name",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#on",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#on.pull_request",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#on.workflow_dispatch",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#permissions",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#permissions.contents",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
       "dst": "script:.github/tests/test-graph-freshness.sh",
       "evidence": ".github/workflows/graph-freshness.yml:147",
       "rel": "runs",
@@ -2119,6 +2275,11 @@
       "evidence": ".gitignore:9",
       "id": "secret-name:.gitignore:salt",
       "item": ".gitignore mentions secret-shaped name 'salt' (value not recorded)"
+    },
+    {
+      "evidence": "AGENTS.md:31",
+      "id": "secret-name:AGENTS.md:secret",
+      "item": "AGENTS.md mentions secret-shaped name 'secret' (value not recorded)"
     },
     {
       "evidence": "Documentation/architecture/codebase-graph.json:2126",
@@ -2281,12 +2442,22 @@
       "item": "graph.config.json mentions secret-shaped name 'secrets_policy' (value not recorded)"
     },
     {
+      "evidence": "tests/test_c4z.py:45",
+      "id": "secret-name:tests/test_c4z.py:salt",
+      "item": "tests/test_c4z.py mentions secret-shaped name 'salt' (value not recorded)"
+    },
+    {
+      "evidence": "tests/test_c4z.py:45",
+      "id": "secret-name:tests/test_c4z.py:test_required_members_and_no_plain_lua_or_salt",
+      "item": "tests/test_c4z.py mentions secret-shaped name 'test_required_members_and_no_plain_lua_or_salt' (value not recorded)"
+    },
+    {
       "evidence": "build/v1/encrypted/Atomberg_Fan.c4z:1",
       "id": "skip:build/v1/encrypted/Atomberg_Fan.c4z",
       "item": "skipped (secret-shaped or generated); name only, content not ingested"
     }
   ],
-  "generated_at": "2026-11-28T01:47:26Z",
+  "generated_at": "2026-12-11T15:00:21Z",
   "nodes": [
     {
       "attrs": {
@@ -2330,6 +2501,17 @@
       },
       "id": "config:Documentation/architecture/codebase-graph.json",
       "source": "Documentation/architecture/codebase-graph.json",
+      "type": "config"
+    },
+    {
+      "attrs": {
+        "lang": "map",
+        "lines": 18,
+        "path": "ci/tests.map",
+        "purpose": ""
+      },
+      "id": "config:ci/tests.map",
+      "source": "ci/tests.map",
       "type": "config"
     },
     {
@@ -2390,9 +2572,9 @@
     {
       "attrs": {
         "lang": "markdown",
-        "lines": 42,
+        "lines": 41,
         "path": "AGENTS.md",
-        "purpose": "driver-fan \u2014 Codex executors"
+        "purpose": "driver-fan"
       },
       "id": "doc:AGENTS.md",
       "source": "AGENTS.md",
@@ -2484,6 +2666,17 @@
       },
       "id": "script:.github/tests/test-graph-freshness.sh",
       "source": ".github/tests/test-graph-freshness.sh",
+      "type": "script"
+    },
+    {
+      "attrs": {
+        "lang": "bash",
+        "lines": 194,
+        "path": "ci/affected.sh",
+        "purpose": "ci/affected.sh - run the tests selected by ci/tests.map for a range."
+      },
+      "id": "script:ci/affected.sh",
+      "source": "ci/affected.sh",
       "type": "script"
     },
     {
@@ -2697,6 +2890,17 @@
     },
     {
       "attrs": {
+        "lang": "python",
+        "lines": 100,
+        "path": "tests/test_c4z.py",
+        "purpose": "Stdlib checks on the committed .c4z package."
+      },
+      "id": "script:tests/test_c4z.py",
+      "source": "tests/test_c4z.py",
+      "type": "script"
+    },
+    {
+      "attrs": {
         "kind": "bash-fn",
         "parent": "",
         "signature": "bad() { FAIL=$((FAIL+1)); echo ...; }"
@@ -2773,6 +2977,106 @@
       },
       "id": "symbol:.github/tests/test-graph-freshness.sh#tracked_clean",
       "source": ".github/tests/test-graph-freshness.sh",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "jobs = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#jobs",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "jobs",
+        "signature": "jobs.ci = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#jobs.ci",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "jobs.ci",
+        "signature": "jobs.ci.runs-on = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#jobs.ci.runs-on",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "jobs.ci",
+        "signature": "jobs.ci.steps = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#jobs.ci.steps",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "name = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#name",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "on = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#on",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "on",
+        "signature": "on.pull_request = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#on.pull_request",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "on",
+        "signature": "on.workflow_dispatch = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#on.workflow_dispatch",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "permissions = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#permissions",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "permissions",
+        "signature": "permissions.contents = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#permissions.contents",
+      "source": ".github/workflows/ci.yml",
       "type": "symbol"
     },
     {
@@ -2918,17 +3222,7 @@
     {
       "attrs": {
         "kind": "section",
-        "parent": "driver-fan \u2014 Codex executors",
-        "signature": "## Build / package / test (as documented in README.md)"
-      },
-      "id": "symbol:AGENTS.md#Build / package / test (as documented in README.md)",
-      "source": "AGENTS.md",
-      "type": "symbol"
-    },
-    {
-      "attrs": {
-        "kind": "section",
-        "parent": "driver-fan \u2014 Codex executors",
+        "parent": "driver-fan",
         "signature": "## Graph"
       },
       "id": "symbol:AGENTS.md#Graph",
@@ -2938,7 +3232,7 @@
     {
       "attrs": {
         "kind": "section",
-        "parent": "driver-fan \u2014 Codex executors",
+        "parent": "driver-fan",
         "signature": "## Layout"
       },
       "id": "symbol:AGENTS.md#Layout",
@@ -2948,20 +3242,50 @@
     {
       "attrs": {
         "kind": "section",
-        "parent": "driver-fan \u2014 Codex executors",
-        "signature": "## Safety"
+        "parent": "driver-fan",
+        "signature": "## Protected paths"
       },
-      "id": "symbol:AGENTS.md#Safety",
+      "id": "symbol:AGENTS.md#Protected paths",
       "source": "AGENTS.md",
       "type": "symbol"
     },
     {
       "attrs": {
         "kind": "section",
-        "parent": "driver-fan \u2014 Codex executors",
-        "signature": "## What this repo is"
+        "parent": "driver-fan",
+        "signature": "## Release"
       },
-      "id": "symbol:AGENTS.md#What this repo is",
+      "id": "symbol:AGENTS.md#Release",
+      "source": "AGENTS.md",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "section",
+        "parent": "driver-fan",
+        "signature": "## Rules"
+      },
+      "id": "symbol:AGENTS.md#Rules",
+      "source": "AGENTS.md",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "section",
+        "parent": "driver-fan",
+        "signature": "## Test"
+      },
+      "id": "symbol:AGENTS.md#Test",
+      "source": "AGENTS.md",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "section",
+        "parent": "driver-fan",
+        "signature": "## What this is"
+      },
+      "id": "symbol:AGENTS.md#What this is",
       "source": "AGENTS.md",
       "type": "symbol"
     },
@@ -2969,9 +3293,9 @@
       "attrs": {
         "kind": "section",
         "parent": "",
-        "signature": "# driver-fan \u2014 Codex executors"
+        "signature": "# driver-fan"
       },
-      "id": "symbol:AGENTS.md#driver-fan \u2014 Codex executors",
+      "id": "symbol:AGENTS.md#driver-fan",
       "source": "AGENTS.md",
       "type": "symbol"
     },
@@ -3053,6 +3377,36 @@
       },
       "id": "symbol:README.md#srcdir = directory holding the driver sources",
       "source": "README.md",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "bash-fn",
+        "parent": "",
+        "signature": "add_all() {"
+      },
+      "id": "symbol:ci/affected.sh#add_all",
+      "source": "ci/affected.sh",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "bash-fn",
+        "parent": "",
+        "signature": "add_cmd() {"
+      },
+      "id": "symbol:ci/affected.sh#add_cmd",
+      "source": "ci/affected.sh",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "bash-fn",
+        "parent": "",
+        "signature": "matches_any() {"
+      },
+      "id": "symbol:ci/affected.sh#matches_any",
+      "source": "ci/affected.sh",
       "type": "symbol"
     },
     {
@@ -5887,6 +6241,96 @@
     },
     {
       "attrs": {
+        "kind": "class",
+        "parent": "",
+        "signature": "class TestC4z(unittest.TestCase):"
+      },
+      "id": "symbol:tests/test_c4z.py#TestC4z",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestC4z",
+        "signature": "def test_license_key_default_is_empty(self):"
+      },
+      "id": "symbol:tests/test_c4z.py#TestC4z.test_license_key_default_is_empty",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestC4z",
+        "signature": "def test_package_present_and_zip_opens(self):"
+      },
+      "id": "symbol:tests/test_c4z.py#TestC4z.test_package_present_and_zip_opens",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestC4z",
+        "signature": "def test_required_members_and_no_plain_lua_or_salt(self):"
+      },
+      "id": "symbol:tests/test_c4z.py#TestC4z.test_required_members_and_no_plain_lua_or_salt",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestC4z",
+        "signature": "def test_version_matches_build_folder(self):"
+      },
+      "id": "symbol:tests/test_c4z.py#TestC4z.test_version_matches_build_folder",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "function",
+        "parent": "",
+        "signature": "def _child_text(elem, name):"
+      },
+      "id": "symbol:tests/test_c4z.py#_child_text",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "function",
+        "parent": "",
+        "signature": "def _driver_root(zf):"
+      },
+      "id": "symbol:tests/test_c4z.py#_driver_root",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "function",
+        "parent": "",
+        "signature": "def _local(tag):"
+      },
+      "id": "symbol:tests/test_c4z.py#_local",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "function",
+        "parent": "",
+        "signature": "def _packages():"
+      },
+      "id": "symbol:tests/test_c4z.py#_packages",
+      "source": "tests/test_c4z.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
         "bytes": 121342,
         "lang": "text",
         "path": "driver_packager/dp/squish",
@@ -5895,6 +6339,17 @@
       "id": "vendor:driver_packager/dp/squish",
       "source": "driver_packager/dp/squish",
       "type": "vendor"
+    },
+    {
+      "attrs": {
+        "lang": "yaml",
+        "lines": 24,
+        "path": ".github/workflows/ci.yml",
+        "purpose": ""
+      },
+      "id": "workflow:.github/workflows/ci.yml",
+      "source": ".github/workflows/ci.yml",
+      "type": "workflow"
     },
     {
       "attrs": {
@@ -5908,7 +6363,7 @@
       "type": "workflow"
     }
   ],
-  "source_commit": "61fd719404e289181d446cd9d7d1cc6a7da09429",
+  "source_commit": "43d1eeba1807e83146a836a9949dccde9e89deb0",
   "sources": [
     {
       "path": ".gitattributes",
@@ -5923,6 +6378,10 @@
       "sha256": "b5a0393fa8b10e87da22a524d44ebd3448041ce863acd414eb80afed22fbe0b6"
     },
     {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "a18ef0f3cd18cf4df6dc1b5ebbda3b049fbb3f105a3c7b125bd7953bb175420f"
+    },
+    {
       "path": ".github/workflows/graph-freshness.yml",
       "sha256": "fa1347e61bd5d690066003788ab7f2db21a3a418f2bd1c2138517e172f868e98"
     },
@@ -5932,15 +6391,23 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "32a81b6ade5c4fa7478b4edeaec01f080f977382bf63ade812b3fb45ec4bede0"
+      "sha256": "81e6fcec13696704ff96b179fcafc3e8f81a084c8e151bb197e7157e1cd0fbb3"
     },
     {
       "path": "Documentation/architecture/codebase-graph.json",
-      "sha256": "128bae6034819122f2a38bfd97febb097c4ff1c247e6c6e122b9e462aa8d645b"
+      "sha256": "993a9bb8d6b73d75dad8c7d65961d3f2b77454fa5716b3489eebc1c42d66285a"
     },
     {
       "path": "README.md",
       "sha256": "47e3a243dd058adc0abb40ddb8b2068f541f8f13b17f3bcdf234e71b1c44828a"
+    },
+    {
+      "path": "ci/affected.sh",
+      "sha256": "dc64365fc0f9c1f4dec9dcd2bfa4d0da21c70186e2df8a1a35590963ae299903"
+    },
+    {
+      "path": "ci/tests.map",
+      "sha256": "ecb1ab8cc1d283774834df33d1dd7501967180a09c43823f8f899e23985ef6c5"
     },
     {
       "path": "driver_packager/.dockerignore",
@@ -6081,6 +6548,10 @@
     {
       "path": "manifest.schema.json",
       "sha256": "e69de2b51144793bfeb7a4a07db3a7609103b35ac22121f15767642bf2a70c5e"
+    },
+    {
+      "path": "tests/test_c4z.py",
+      "sha256": "673ce7e3970063226569ea49f18c8b3867c749440b32295289588f02fa96d679"
     }
   ]
 }

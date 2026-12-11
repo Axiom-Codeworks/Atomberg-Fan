@@ -1,0 +1,17 @@
+\.md	skip
+^\.github/	skip
+^ci/	skip
+^Documentation/architecture/codebase-graph\.json$	skip
+^build/.*\.c4z$	python3 tests/test_c4z.py
+^tests/.*\.py$	python3 tests/test_c4z.py
+^driver_packager/.*\.(py|sh|go)$	python3 tests/test_c4z.py
+^driver_packager/action\.yml$	python3 tests/test_c4z.py
+^driver_packager/Dockerfile$	python3 tests/test_c4z.py
+^driver_packager/\.(dockerignore|gitignore)$	python3 tests/test_c4z.py
+^driver_packager/(dp|dp3|dplite|dplite3)/squish$	python3 tests/test_c4z.py
+^\.(gitattributes|gitignore)$	python3 tests/test_c4z.py
+^generator/.*\.py$	PYTHONDONTWRITEBYTECODE=1 python3 generator/project_graph.py --selftest
+^graph\.config\.json$	PYTHONDONTWRITEBYTECODE=1 python3 generator/project_graph.py --selftest
+^manifest\.schema\.json$	PYTHONDONTWRITEBYTECODE=1 python3 generator/project_graph.py --selftest
+^graph-template-VERSION$	PYTHONDONTWRITEBYTECODE=1 python3 generator/project_graph.py --selftest
+^\.githooks/	PYTHONDONTWRITEBYTECODE=1 python3 generator/project_graph.py --selftest
